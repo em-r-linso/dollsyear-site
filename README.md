@@ -9,10 +9,9 @@ The website for Doll's Year, at dollsyear.com. It's built with Next.js and turne
 | The words on the page | `app/page.js` | The text between the tags, like `<p>@dollsyear</p>` |
 | Colors, typeface, text sizes | `app/globals.css` | The **Settings** block at the top |
 | The title in the browser tab | `app/layout.js` | `title: "Doll's Year"` |
+| The short description search engines show | `app/layout.js` | `description: "..."` |
 
 Colors are hex codes: `#000000` is black and `#ffffff` is white.
-
-One quirk: in `page.js`, an apostrophe is written as `&apos;`, so "Doll's" appears as `Doll&apos;s`. That's a React rule.
 
 ## Seeing your changes on your own computer (optional)
 
@@ -26,6 +25,8 @@ npm run dev     # starts a preview at http://localhost:3000
 The preview updates each time you save a file. Press Ctrl+C in the terminal to stop it.
 
 ## How changes go live
+
+These steps work once the Netlify site is connected to this repo, with `main` as its production branch.
 
 1. Changes are made on a branch and proposed in a pull request (PR).
 2. Netlify builds a preview link for every PR, so you can see it before it's live.

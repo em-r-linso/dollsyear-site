@@ -4,7 +4,7 @@
 export default function Home() {
   return (
     <main>
-      <h1>Doll&apos;s Year</h1>
+      <h1>Doll's Year</h1>
       <p>@dollsyear</p>
       <p>
         <a href="mailto:emma@dollsyear.com">emma@dollsyear.com</a>
