@@ -1,0 +1,43 @@
+/* ===== Settings: change these to restyle the whole site ===== */
+:root {
+  --background: #000000; /* page color */
+  --text: #ffffff; /* text color */
+  --font: system-ui, sans-serif; /* typeface */
+  --title-size: 3rem; /* size of "Doll's Year" */
+  --line-size: 1.25rem; /* size of the other lines */
+}
+
+/* ===== Page layout: everything centered on the screen ===== */
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: var(--background);
+  color: var(--text);
+  font-family: var(--font);
+}
+
+main {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* centers left-to-right */
+  justify-content: center; /* centers top-to-bottom */
+  text-align: center;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+h1 {
+  font-size: var(--title-size);
+  margin: 0 0 1rem;
+}
+
+p {
+  font-size: var(--line-size);
+  margin: 0.25rem 0;
+}
+
+a {
+  color: var(--text);
+}

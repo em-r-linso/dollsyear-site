@@ -1,0 +1,7 @@
+# Tells Netlify how to build the site.
+[build]
+  command = "npm run build" # builds the site
+  publish = "out"           # the folder of finished HTML files
+
+[build.environment]
+  NODE_VERSION = "22"
