@@ -7,7 +7,7 @@ The website for Doll's Year, at dollsyear.com. It's built with Next.js and turne
 | To change… | Edit this file | What to look for |
 |---|---|---|
 | The words on the page | `app/page.js` | The text between the tags, like `<h1>Doll's Year</h1>` |
-| Social media links | `app/page.js` | Each `<a ...>` block: the address goes in `href="..."`, the label (read aloud by screen readers) in `aria-label="..."`, and the icon is the `<Si... />` tag. Copy a block to add a link. Icon names are listed at react-icons.github.io/react-icons (search "Simple Icons"). |
+| Social media links | `app/page.js` | Each `<a ...>` block: the address goes in `href="..."`, the label (read aloud by screen readers) in `aria-label="..."`, and the icon is the `<Si... />` tag. Copy a block to add a link, and add the new icon's name to the `import` line at the top of the file (otherwise the build fails). Icon names are listed at react-icons.github.io/react-icons (search "Simple Icons"). |
 | Colors, typeface, text and icon sizes | `app/globals.css` | The **Settings** block at the top |
 | The title in the browser tab | `app/layout.js` | `title: "Doll's Year"` |
 | The short description search engines show | `app/layout.js` | `description: "..."` |

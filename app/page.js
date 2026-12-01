@@ -2,6 +2,7 @@
 // To change the words, edit the text between the tags below.
 // To add a social link, copy one <a ...>...</a> block and change the address,
 // the label, and the icon (icons come from react-icons.github.io/react-icons).
+// A new icon's name must also be added to the import line just below.
 
 import { SiTiktok, SiYoutube, SiInstagram } from "react-icons/si";
 
