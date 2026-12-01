@@ -5,6 +5,7 @@
   --font: system-ui, sans-serif; /* typeface */
   --title-size: 3rem; /* size of "Doll's Year" */
   --line-size: 1.25rem; /* size of the other lines */
+  --icon-size: 1.75rem; /* size of the social media icons */
 }
 
 /* ===== Page layout: everything centered on the screen ===== */
@@ -42,16 +43,16 @@ a {
   color: var(--text);
 }
 
-/* ===== Social links: a row that wraps onto two lines on narrow screens ===== */
+/* ===== Social links: a centered row of icons ===== */
 .social-links {
   display: flex;
-  flex-wrap: wrap;
   justify-content: center;
-  gap: 0.5rem 1.5rem; /* space between links: up-down, then left-right */
-  font-size: var(--line-size);
-  margin: 0.25rem 0 0.75rem;
+  gap: 1rem; /* space between icons */
+  margin: 0.25rem 0 0.25rem;
 }
 
 .social-links a {
-  padding: 0.5rem 0.25rem; /* bigger tap area for thumbs on phones */
+  display: flex;
+  padding: 0.5rem; /* bigger tap area for thumbs on phones */
+  font-size: var(--icon-size); /* icons size themselves from this */
 }
