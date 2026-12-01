@@ -6,7 +6,8 @@ The website for Doll's Year, at dollsyear.com. It's built with Next.js and turne
 
 | To change… | Edit this file | What to look for |
 |---|---|---|
-| The words on the page | `app/page.js` | The text between the tags, like `<p>@dollsyear</p>` |
+| The words on the page | `app/page.js` | The text between the tags, like `<h1>Doll's Year</h1>` |
+| Social media links | `app/page.js` | Lines like `<a href="https://www.tiktok.com/@dollsyear">TikTok</a>`: the address goes in quotes, the label between the tags. Copy a line to add a new link. |
 | Colors, typeface, text sizes | `app/globals.css` | The **Settings** block at the top |
 | The title in the browser tab | `app/layout.js` | `title: "Doll's Year"` |
 | The short description search engines show | `app/layout.js` | `description: "..."` |
